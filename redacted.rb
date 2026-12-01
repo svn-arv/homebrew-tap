@@ -5,21 +5,21 @@
 class Redacted < Formula
   desc "Local secret protection for prompts, tool calls, and tool results in AI coding assistants."
   homepage "https://redacted.my.id/"
-  version "1.3.0"
+  version "1.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/svn-arv/redacted/releases/download/v1.3.0/redacted_darwin_amd64.tar.gz"
-      sha256 "6750f7919df1f68c7101a2a58ed2cdce90eddded9ea34e5001fe907b3e2c1ce7"
+      url "https://github.com/svn-arv/redacted/releases/download/v1.3.1/redacted_darwin_amd64.tar.gz"
+      sha256 "2456dcf320ebb203ef97fe48280b7abd5920d5070e579f4ca7884b789896834c"
 
       define_method(:install) do
         bin.install "redacted"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/svn-arv/redacted/releases/download/v1.3.0/redacted_darwin_arm64.tar.gz"
-      sha256 "3928d88a1f79526eaaaffc7c12ddc189eaf5cadf6e4b11d3440dbe0b3af81f03"
+      url "https://github.com/svn-arv/redacted/releases/download/v1.3.1/redacted_darwin_arm64.tar.gz"
+      sha256 "d02111f65f9eddc67316124b37e4a3a42aea229337a23b6a4df4d440fa9fcf77"
 
       define_method(:install) do
         bin.install "redacted"
@@ -29,15 +29,15 @@ class Redacted < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/svn-arv/redacted/releases/download/v1.3.0/redacted_linux_amd64.tar.gz"
-      sha256 "2669d323645c3456b8e6b67631c740bea4f706eaca010198e05b92471c012ee9"
+      url "https://github.com/svn-arv/redacted/releases/download/v1.3.1/redacted_linux_amd64.tar.gz"
+      sha256 "1c1c57f14cde587f7c64c9e79be3064f67b1d7e265f36130127c6718955d59f1"
       define_method(:install) do
         bin.install "redacted"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/svn-arv/redacted/releases/download/v1.3.0/redacted_linux_arm64.tar.gz"
-      sha256 "b7dbd023e8bdc4c371cfd63c05f218ce9ef0db827eee55d15312e74ca039049d"
+      url "https://github.com/svn-arv/redacted/releases/download/v1.3.1/redacted_linux_arm64.tar.gz"
+      sha256 "6accc84e70fbac6458916bac8f209c2854f4c7b26942503d2b8d4238d2b5c7bf"
       define_method(:install) do
         bin.install "redacted"
       end
